@@ -1,0 +1,27 @@
+{
+  "logreg_params": {
+    "classifier__C": 0.1,
+    "classifier__penalty": "l1"
+  },
+  "logreg_auc": 0.8893501723427562,
+  "rf_params": {
+    "classifier__n_estimators": 200,
+    "classifier__min_samples_leaf": 5,
+    "classifier__max_depth": null
+  },
+  "rf_auc": 0.9185642793259036,
+  "keras_tuner_params": {
+    "num_layers": 1,
+    "units_0": 32,
+    "dropout_0": 0.2,
+    "learning_rate": 0.001,
+    "units_1": 96,
+    "dropout_1": 0.1,
+    "tuner/epochs": 50,
+    "tuner/initial_epoch": 17,
+    "tuner/bracket": 1,
+    "tuner/round": 1,
+    "tuner/trial_id": "0075"
+  },
+  "keras_auc": 0.9166649918099508
+}
