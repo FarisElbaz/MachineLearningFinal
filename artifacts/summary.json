@@ -1,27 +1,42 @@
 {
   "logreg_params": {
-    "classifier__C": 0.1,
-    "classifier__penalty": "l1"
+    "C": 1.0,
+    "penalty": "l1"
   },
-  "logreg_auc": 0.8893501723427562,
   "rf_params": {
-    "classifier__n_estimators": 200,
-    "classifier__min_samples_leaf": 5,
-    "classifier__max_depth": null
+    "n_estimators": 350,
+    "max_depth": 10,
+    "min_samples_split": 9,
+    "min_samples_leaf": 5,
+    "max_features": null
   },
-  "rf_auc": 0.9185642793259036,
+  "rf_auc": 0.9226052898674518,
+  "svm_params": {
+    "C": 0.017654677164766083,
+    "kernel": "linear"
+  },
+  "svm_auc": 0.9042090824129996,
+  "xgb_params": {
+    "n_estimators": 431,
+    "max_depth": 5,
+    "learning_rate": 0.011335438058744018,
+    "gamma": 4.307082210197554e-07,
+    "subsample": 0.7025797574105651,
+    "colsample_bytree": 0.9759557719765818
+  },
+  "xgb_auc": 0.9287999567886966,
   "keras_tuner_params": {
-    "num_layers": 1,
-    "units_0": 32,
-    "dropout_0": 0.2,
+    "num_layers": 2,
+    "units_0": 128,
+    "dropout_0": 0.1,
     "learning_rate": 0.001,
     "units_1": 96,
     "dropout_1": 0.1,
     "tuner/epochs": 50,
     "tuner/initial_epoch": 17,
-    "tuner/bracket": 1,
-    "tuner/round": 1,
-    "tuner/trial_id": "0075"
+    "tuner/bracket": 3,
+    "tuner/round": 3,
+    "tuner/trial_id": "0046"
   },
-  "keras_auc": 0.9166649918099508
+  "keras_auc": 0.8722126197103838
 }
