@@ -52,6 +52,9 @@ MODEL_REUSE_MODE = "auto"
 # Define suffix for artifacts based on SMOTE usage
 SUFFIX = '_smote' if USE_SMOTE else '_no_smote'
 
+# --- PREPROCESSOR PATH (Critical for production inference) ---
+PREPROCESSOR_PATH = ARTIFACTS_DIR / f'preprocessor{SUFFIX}.pkl'
+
 print(f"--- Configuration ---")
 print(f"USE_SMOTE: {USE_SMOTE}")
 print(f"Artifact Suffix: {SUFFIX}")
@@ -117,6 +120,10 @@ preprocessor = ColumnTransformer(
 # This ensures no leakage of test data statistics into the scaler
 print("Fitting preprocessor on X_train...")
 preprocessor.fit(X_train)
+
+# Save the fitted preprocessor for production use
+joblib.dump(preprocessor, PREPROCESSOR_PATH)
+print(f"✅ Preprocessor saved to {PREPROCESSOR_PATH}")
 
 # Preprocess X_test for final evaluation (standard procedure)
 # Note: For models using pipelines, this might be redundant if the pipeline includes the preprocessor,
