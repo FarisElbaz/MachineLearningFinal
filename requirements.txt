@@ -1,0 +1,13 @@
+pandas
+numpy
+matplotlib
+seaborn
+joblib
+scikit-learn==1.6.1
+xgboost
+optuna
+imbalanced-learn
+tensorflow
+keras-tuner
+dill
+streamlit

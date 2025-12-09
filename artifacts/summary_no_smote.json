@@ -3,7 +3,7 @@
     "classifier__C": 0.1,
     "classifier__penalty": "l1"
   },
-  "logreg_auc": 0.8891479333942981,
+  "logreg_auc": 0.8891592386771312,
   "rf_params": {
     "n_estimators": 350,
     "max_depth": 10,
@@ -11,12 +11,12 @@
     "min_samples_leaf": 5,
     "max_features": null
   },
-  "rf_auc": 0.9271173538603773,
+  "rf_auc": 0.9271160977178403,
   "svm_params": {
     "C": 0.017654677164766083,
     "kernel": "linear"
   },
-  "svm_auc": 0.8942007667494045,
+  "svm_auc": 0.8941982544643305,
   "xgb_params": {
     "n_estimators": 431,
     "max_depth": 5,
@@ -25,21 +25,21 @@
     "subsample": 0.7025797574105651,
     "colsample_bytree": 0.9759557719765818
   },
-  "xgb_auc": 0.9310289817206139,
+  "xgb_auc": 0.9310302378631509,
   "keras_params": {
     "num_layers": 2,
     "units_0": 128,
-    "dropout_0": 0.2,
+    "dropout_0": 0.1,
     "learning_rate": 0.001,
-    "units_1": 32,
-    "dropout_1": 0.2,
+    "units_1": 96,
+    "dropout_1": 0.1,
     "tuner/epochs": 50,
     "tuner/initial_epoch": 17,
     "tuner/bracket": 3,
     "tuner/round": 3,
-    "tuner/trial_id": "0048"
+    "tuner/trial_id": "0046"
   },
-  "keras_auc": 0.879459306006371,
+  "keras_auc": 0.8723043181155853,
   "keras_v3_params": {
     "num_layers": 4,
     "units_0": 256,
@@ -61,5 +61,5 @@
     "tuner/round": 2,
     "tuner/trial_id": "0228"
   },
-  "keras_v3_auc": 0.9086080935775946
+  "keras_v3_auc": 0.9086382409984827
 }
